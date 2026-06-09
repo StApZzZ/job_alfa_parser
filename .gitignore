@@ -22,3 +22,17 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+*:Zone.Identifier
+
+# SSH keys / deploy credentials — must never be committed
+deploy_prod_key
+deploy_prod_key.pub
+*.pem
+id_*
+*_key
+*_key.pub
+
+# Local helper scripts
+.push.sh
+.commit.sh
+.git_commit_msg.tmp
